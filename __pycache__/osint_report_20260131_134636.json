@@ -1,0 +1,81 @@
+{
+    "timestamp": "2026-01-31T13:46:15.186975",
+    "phone_info": {
+        "number": "+34641404962",
+        "valid": true,
+        "country": "España",
+        "carrier": "DigiMobil",
+        "timezones": [
+            "Atlantic/Canary",
+            "Europe/Madrid"
+        ],
+        "number_type": "Móvil",
+        "international": "+34 641 40 49 62",
+        "national": "641 40 49 62",
+        "e164": "+34641404962"
+    },
+    "usernames": [],
+    "social_media": {},
+    "search_urls": [
+        {
+            "category": "Redes Sociales",
+            "url": "https://www.google.com/search?q=site:facebook.com+34641404962"
+        },
+        {
+            "category": "Redes Sociales",
+            "url": "https://www.google.com/search?q=site:instagram.com+34641404962"
+        },
+        {
+            "category": "Redes Sociales",
+            "url": "https://www.google.com/search?q=site:twitter.com+34641404962"
+        },
+        {
+            "category": "Redes Sociales",
+            "url": "https://www.google.com/search?q=site:linkedin.com+34641404962"
+        },
+        {
+            "category": "Redes Sociales",
+            "url": "https://www.google.com/search?q=site:tiktok.com+34641404962"
+        },
+        {
+            "category": "Redes Sociales",
+            "url": "https://www.google.com/search?q=site:telegram.org+34641404962"
+        },
+        {
+            "category": "Búsqueda General",
+            "url": "https://www.google.com/search?q=\"+34641404962\""
+        },
+        {
+            "category": "Búsqueda General",
+            "url": "https://www.google.com/search?q=\"34641404962\""
+        },
+        {
+            "category": "Búsqueda General",
+            "url": "https://www.bing.com/search?q=\"34641404962\""
+        },
+        {
+            "category": "Búsqueda General",
+            "url": "https://duckduckgo.com/?q=\"34641404962\""
+        },
+        {
+            "category": "Reputación",
+            "url": "https://www.google.com/search?q=34641404962+spam"
+        },
+        {
+            "category": "Reputación",
+            "url": "https://www.google.com/search?q=34641404962+scam"
+        },
+        {
+            "category": "Reputación",
+            "url": "https://www.google.com/search?q=34641404962+estafa"
+        },
+        {
+            "category": "Plataformas de Verificación",
+            "url": "https://www.truecaller.com/search/es/34641404962"
+        },
+        {
+            "category": "Plataformas de Verificación",
+            "url": "https://sync.me/search/?number=34641404962"
+        }
+    ]
+}
